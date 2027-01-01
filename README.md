@@ -1,5 +1,7 @@
 # 3D → 2D Starfield Observatory
 
+**Live Demo:** [https://3d-to-2d-starfield-observatory.vercel.app](https://3d-to-2d-starfield-observatory.vercel.app)
+
 An interactive space visualization and linear algebra project demonstrating how **3D astronomical star coordinates** are transformed and projected onto a **2D sky plane** using explicit **Python + NumPy** mathematics.
 
 ## Key Features
